@@ -96,8 +96,10 @@ It is an example of how to adapt the look; edit the constants in the "Optional e
 - Movement is up to you: `PersonLook` animates in place and never moves its transform (root motion is not used).
 - The tint masks are found with color heuristics on the head and body textures; some avatars may need tweaks (`--preview` shows them).
 - `_facial` FBX variants and blend shapes are not used.
-- Checked with Unity 6000.3.30f1 + URP 17.3.0 on macOS, one avatar (`Male_Adult_10`) with walk and idle,
-  package embedded in `Packages/`. Other avatars and platforms have not been checked in a clean project.
+- Checked in a new empty project with Unity 6000.3.30f1 + URP 17.3.0 on macOS: one avatar (`Male_Adult_10`) with
+  walk and idle imported, catalog built and `PeopleShot` rendered, both with the package embedded in `Packages/` and
+  installed from the git URL. Other avatars, the `--example-recolor` variants, a custom root folder and other
+  platforms have not been checked in a clean project.
 
 ## Tests
 
