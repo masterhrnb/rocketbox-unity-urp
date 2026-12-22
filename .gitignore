@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Rocketbox source files and prepared output are never committed
+*.fbx
+*.tga
+rocketbox-src/

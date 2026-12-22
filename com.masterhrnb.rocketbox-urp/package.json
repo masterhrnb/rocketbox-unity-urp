@@ -1,0 +1,13 @@
+{
+  "name": "com.masterhrnb.rocketbox-urp",
+  "version": "0.1.0",
+  "displayName": "Rocketbox for URP",
+  "description": "Import Microsoft Rocketbox avatars into Unity 6 + URP as Humanoid characters: import settings, URP Lit materials with hair / clothing tint, a catalog, and a runtime PersonLook component with idle / walk blending. Avatar files are not included.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "author": { "name": "masterhrnb", "url": "https://github.com/masterhrnb" },
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.3"
+  },
+  "keywords": ["rocketbox", "urp", "humanoid", "avatar", "crowd"]
+}
